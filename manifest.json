@@ -1,0 +1,46 @@
+{
+  "name": "Focus — Productivité",
+  "short_name": "Focus",
+  "description": "Agenda, tâches, notes et habitudes synchronisés sur tous vos appareils.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Agenda",
+      "url": "./?view=agenda",
+      "description": "Ouvrir l'agenda"
+    },
+    {
+      "name": "Nouvelle tâche",
+      "url": "./?view=tasks&new=1",
+      "description": "Créer une tâche"
+    }
+  ],
+  "categories": ["productivity", "lifestyle"],
+  "screenshots": []
+}
